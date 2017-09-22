@@ -60,6 +60,7 @@
 
 <pre>
 {
+        id: mongoose.Types.ObjectId
         course_num: string;   
         display_name: string;    
         semester: string;

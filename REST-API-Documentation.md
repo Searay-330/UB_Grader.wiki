@@ -8,7 +8,7 @@
 
 * **URL Params**: None
 
-* **Success Response**: If authenticated by Google OAuth, redirects to /courses.
+* **Success Response**: If authenticated by Google OAuth, redirects to `/courses`.
 
 * **Error Response**: Not applicable.
 

@@ -1,138 +1,164 @@
 ### Google OAuth Login
 
 ***
-* **URL**: /api/auth/google
+* **URL**: `/api/auth/google`
 
 * **Method**:
  `GET`
 
-* **URL Params**
+* **URL Params**: None
 
-* **Success Response**
+* **Success Response**: If authenticated by Google OAuth, redirects to /courses.
 
-* **Error Response**
+* **Error Response**: Not applicable.
 
 
 
 ### Log User Out
 
 ***
-* **URL**: /api/logout
+* **URL**: `/api/logout`
 
 * **Method**:
  `GET`
 
-* **URL Params**
+* **URL Params**: None
 
-* **Success Response**
+* **Success Response**: Redirects user back to homepage.
 
-* **Error Response**
+* **Error Response**: Not applicable.
 
 
 
 ### Determine Which User Is Logged In
 
 ***
-* **URL**: /api/current_user
+* **URL**: `/api/current_user`
 
 * **Method**:
  `GET`
 
-* **URL Params**
+* **URL Params**: None
 
-* **Success Response**
+* **Success Response**: Sends back a JSON of the user's information as stored in the database.
 
-* **Error Response**
+* **Error Response**: Not applicable. Will not return anything if no one is logged in.
 
 
 
 ### Get Courses Of A User
 
 ***
-* **URL**: /api/courses
+* **URL**: `/api/courses`
 
 * **Method**:
  `GET`
 
-* **URL Params**
+* **URL Params**: None
 
-* **Success Response**
+* **Success Response**: Returns a list of JSON objects, where each JSON object contains the following information:
 
-* **Error Response**
+<pre>
+{
+        course_num: string;   
+        display_name: string;    
+        semester: string;
+}
+</pre>
+
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message
 
 
 
 ### Get All Assignments Of A Course
 
 ***
-* **URL**: /api/courses/:course_id/assignments
+* **URL**: `/api/courses/:course_id/assignments`
 
 * **Method**:
  `GET`
 
-* **URL Params**
+* **URL Params**: `course_id= id of course as stored in database `
 
-* **Success Response**
+* **Success Response**: Returns a list of JSON objects, where each JSON object contains an assignment's details, as stored in the database.
 
-* **Error Response**
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message
 
 ### Get All Students In A Course
 
 ***
-* **URL**: /api/courses/:course_id/students
+* **URL**: `/api/courses/:course_id/students`
 
 * **Method**:
  `GET`
 
-* **URL Params**
+* **URL Params**: `course_id= id of course as stored in database `
 
-* **Success Response**
+* **Success Response**: Returns a list of JSON objects, where each JSON object contains the student's information, as stored in the database.
 
-* **Error Response**
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message
 
 ### Get All Sections Of A Course
 
 ***
-* **URL**: /api/courses/:course_id/sections
+* **URL**: `/api/courses/:course_id/sections`
 
 * **Method**:
  `GET`
 
-* **URL Params**
+* **URL Params**: `course_id= id of course as stored in database `
 
-* **Success Response**
+* **Success Response**: Returns a list of JSON objects, where each JSON object contains the section's information of specified course, as stored in the database.
 
-* **Error Response**
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message
 
 
 ### Get All Students In A Specific Section
 
 ***
-* **URL**: /api/courses/:course_id/:section_id/students
+* **URL**: `/api/courses/:course_id/:section_id/students`
 
 * **Method**:
  `GET`
 
-* **URL Params**
+* **URL Params**:  `course_id= id of course as stored in database ` `section_id= id of section as stored in database `
 
-* **Success Response**
+* **Success Response**: Returns a list of JSON objects, where each JSON object contains the student in a specific section's information, as stored in the database.
 
-* **Error Response**
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message
 
 
 ### Get Information About A Specific User
 
 ***
-* **URL**: /api/users/:user_id
+* **URL**: `/api/users/:user_id`
 
 * **Method**:
  `GET`
 
-* **URL Params**
+* **URL Params**: `user_id= id of user as stored in database `
 
-* **Success Response**
+* **Success Response**: Returns a JSON object containing the user's information as stored in the database
 
-* **Error Response**
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message
 
 
 

@@ -1,19 +1,19 @@
 # Frontend
-## Dave 
+### Dave 
 * Focus on endpoints with the back end team. Also our resident debugger.
-## Richard 
+### Richard 
 * Focus on front end user path/interface design. In charge of video editing and submission.
-## Kevin 
+### Kevin 
 * Distributed focus. React enthusiast. Keeper of the repository. Writer of documentation. 
 
 
 # Backend
-## Aamel:
+### Aamel:
 * Set up Mongoose Schemas for MongoDB (based off DB design created with group)
 * Creating Users
 * Login authentication (Google Oauth temporary until switch directly to shiboleth)
 * Ensure appropriate authentication for each view depending on user permissions
-CRUD courses to User 
+* CRUD courses to User 
 * Creating Courses
 * CRUD users to Courses 
 * Import .csv roster from UBLearns and write script to assign users to courses
@@ -21,7 +21,7 @@ CRUD courses to User
 * CRUD sections for classes 
 * Set start, end, due dates
 * Add users to section by updating section id of user in his courses section
-## Dhruv:
+### Dhruv:
 * Submissions
 * Save with unique names for form and file.
 * Set unique versions.
@@ -36,7 +36,7 @@ CRUD courses to User
 * Send jobs to Tango
 * Handle regrade calls
 * Handle callback
-## Adhish:
+### Adhish:
 * CRUD assignments
 * Section based
 * Start, end, and due date

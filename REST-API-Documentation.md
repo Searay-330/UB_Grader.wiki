@@ -77,12 +77,12 @@
 ### Get All Assignments Of A Course
 
 ***
-* **URL**: `/api/courses/:course_id/assignments`
+* **URL**: `/api/courses/:course_num/assignments`
 
 * **Method**:
  `GET`
 
-* **URL Params**: `course_id= id of course as stored in database `
+* **URL Params**: `course_num= course_num of course as stored in database `
 
 * **Success Response**: Returns a list of JSON objects, where each JSON object contains an assignment's details, as stored in the database.
 
@@ -94,12 +94,12 @@
 ### Get All Students In A Course
 
 ***
-* **URL**: `/api/courses/:course_id/students`
+* **URL**: `/api/courses/:course_num/students`
 
 * **Method**:
  `GET`
 
-* **URL Params**: `course_id= id of course as stored in database `
+* **URL Params**: `course_num= course_num of course as stored in database `
 
 * **Success Response**: Returns a list of JSON objects, where each JSON object contains the student's information, as stored in the database.
 
@@ -111,12 +111,12 @@
 ### Get All Sections Of A Course
 
 ***
-* **URL**: `/api/courses/:course_id/sections`
+* **URL**: `/api/courses/:course_num/sections`
 
 * **Method**:
  `GET`
 
-* **URL Params**: `course_id= id of course as stored in database `
+* **URL Params**: `course_num= course_num of course as stored in database `
 
 * **Success Response**: Returns a list of JSON objects, where each JSON object contains the section's information of specified course, as stored in the database.
 
@@ -129,12 +129,12 @@
 ### Get All Students In A Specific Section
 
 ***
-* **URL**: `/api/courses/:course_id/:section_id/students`
+* **URL**: `/api/courses/:course_num/:section_id/students`
 
 * **Method**:
  `GET`
 
-* **URL Params**:  `course_id= id of course as stored in database ` `section_id= id of section as stored in database `
+* **URL Params**:  `course_num= course_num of course as stored in database ` `section_id= id of section as stored in database `
 
 * **Success Response**: Returns a list of JSON objects, where each JSON object contains the student in a specific section's information, as stored in the database.
 

@@ -1,3 +1,12 @@
+# Frontend
+## Dave 
+* Focus on endpoints with the back end team. Also our resident debugger.
+## Richard 
+* Focus on front end user path/interface design. In charge of video editing and submission.
+## Kevin 
+* Distributed focus. React enthusiast. Keeper of the repository. Writer of documentation. 
+
+
 # Backend
 ## Aamel:
 * Set up Mongoose Schemas for MongoDB (based off DB design created with group)

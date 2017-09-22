@@ -1,4 +1,5 @@
-# Aamel:
+# Backend
+## Aamel:
 * Set up Mongoose Schemas for MongoDB (based off DB design created with group)
 * Creating Users
 * Login authentication (Google Oauth temporary until switch directly to shiboleth)
@@ -11,7 +12,7 @@ CRUD courses to User
 * CRUD sections for classes 
 * Set start, end, due dates
 * Add users to section by updating section id of user in his courses section
-# Dhruv:
+## Dhruv:
 * Submissions
 * Save with unique names for form and file.
 * Set unique versions.
@@ -26,7 +27,7 @@ CRUD courses to User
 * Send jobs to Tango
 * Handle regrade calls
 * Handle callback
-# Adhish:
+## Adhish:
 * CRUD assignments
 * Section based
 * Start, end, and due date

@@ -1,9 +1,10 @@
 ### Google OAuth Login
 
 ***
-* **URL**
+* **URL**: /api/auth/google
 
-* **Method**
+* **Method**:
+ `GET`
 
 * **URL Params**
 
@@ -16,9 +17,10 @@
 ### Log User Out
 
 ***
-* **URL**
+* **URL**: /api/logout
 
-* **Method**
+* **Method**:
+ `GET`
 
 * **URL Params**
 
@@ -31,9 +33,10 @@
 ### Determine Which User Is Logged In
 
 ***
-* **URL**
+* **URL**: /api/current_user
 
-* **Method**
+* **Method**:
+ `GET`
 
 * **URL Params**
 
@@ -46,9 +49,10 @@
 ### Get Courses Of A User
 
 ***
-* **URL**
+* **URL**: /api/courses
 
-* **Method**
+* **Method**:
+ `GET`
 
 * **URL Params**
 
@@ -61,9 +65,10 @@
 ### Get All Assignments Of A Course
 
 ***
-* **URL**
+* **URL**: /api/courses/:course_id/assignments
 
-* **Method**
+* **Method**:
+ `GET`
 
 * **URL Params**
 
@@ -74,9 +79,10 @@
 ### Get All Students In A Course
 
 ***
-* **URL**
+* **URL**: /api/courses/:course_id/students
 
-* **Method**
+* **Method**:
+ `GET`
 
 * **URL Params**
 
@@ -87,9 +93,10 @@
 ### Get All Sections Of A Course
 
 ***
-* **URL**
+* **URL**: /api/courses/:course_id/sections
 
-* **Method**
+* **Method**:
+ `GET`
 
 * **URL Params**
 
@@ -101,9 +108,10 @@
 ### Get All Students In A Specific Section
 
 ***
-* **URL**
+* **URL**: /api/courses/:course_id/:section_id/students
 
-* **Method**
+* **Method**:
+ `GET`
 
 * **URL Params**
 
@@ -115,9 +123,10 @@
 ### Get Information About A Specific User
 
 ***
-* **URL**
+* **URL**: /api/users/:user_id
 
-* **Method**
+* **Method**:
+ `GET`
 
 * **URL Params**
 

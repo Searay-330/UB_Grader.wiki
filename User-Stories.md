@@ -1,5 +1,4 @@
 # MVP:
----
 * **Login** - User will enter their username to login. A user can be an instructor or a student. Long-term plan is to login directly with shibboleth, but that is outside the scope of this project.
 
 * **Courses** - The first thing the student should see upon login is a list of their courses. Clicking a course will show assignments/grades for that course. An instructor can create courses and add students to them.
@@ -11,7 +10,6 @@
 * **Gradebook** - User clicks the gradebook associated with each course to see a summary of their assignments and grades.
 
 # Add-on Features
----
 * **Grade sheet** - Instructors can view a full list of students and their grades for particular assignments
 
 * **Submission history per assignment** - Assignments should have a complete history of submissions associated with them instead of simply the most recent one as in the MVP.

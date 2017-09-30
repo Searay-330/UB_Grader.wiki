@@ -53,13 +53,21 @@
 * **Method**:
  `POST`
 
-* **Request Body (as a JSON)**:
-Example:
+* **Request Format (should be part of req.body as a JSON)**:
 <pre>
 {
-        course_num: "cse331-f17";   
-        display_name: "CSE 331: Introduction to Algorithm Design";    
-        semester: "Fall 17";
+        course_num: string  
+        display_name: string    
+        semester: string
+}
+</pre>
+
+Example of what the 3 fields of req.body should contain:
+<pre>
+{
+        course_num: "cse331-f17",
+        display_name: "CSE 331: Introduction to Algorithm Design",    
+        semester: "Fall 17"
 }
 </pre>
 
@@ -72,6 +80,57 @@ Example:
     * Status: 500
     * Content: Actual error message
 
+
+### Update a Course
+
+***
+* **URL**: `/api/courses/:course_num/update`
+
+* **Method**:
+ `POST`
+
+* **Request Format (should be part of req.body as a JSON)**:
+<pre>
+{
+        display_name: string
+        semester: string
+        sections: [{
+                     name: string
+                     start_date: Date
+                     due_date: Date
+                     end_date: Date
+                  }]
+}
+</pre>
+
+Example of what req.body can contain:
+<pre>
+{
+        display_name: "CSE 331: Introduction to Algorithm Analysis and Design",   
+        semester: "Fall 2017",
+        sections: [{
+                    name: "Section 1",
+                    start_date: "09/20/2017",
+                    due_date: "09/25/2017",
+                    end_date: "09/28/2017"
+                  },
+                  {
+                    name: "Section 2",
+                    start_date: "09/21/2017",
+                    due_date: "09/26/2017",
+                    end_date: "09/29/2017"
+                  }]
+}
+</pre>
+
+* **URL Params**: `course_num = course_num of course as stored in database `
+
+* **Success Response**: Returns a JSON object of the updated course
+
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message
 
 
 

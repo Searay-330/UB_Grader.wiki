@@ -45,7 +45,7 @@
 * **Error Response**: Not applicable. Will not return anything if no one is logged in.
 
 
-### Create a new course
+### Create A New Course
 
 ***
 * **URL**: `/api/courses/create`
@@ -81,7 +81,7 @@ Example of what the 3 fields of req.body should contain:
     * Content: Actual error message
 
 
-### Update a Course
+### Update A Course
 
 ***
 * **URL**: `/api/courses/:course_num/update`

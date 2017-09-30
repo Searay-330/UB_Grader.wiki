@@ -45,6 +45,34 @@
 * **Error Response**: Not applicable. Will not return anything if no one is logged in.
 
 
+### Create a new course
+
+***
+* **URL**: `/api/courses/create`
+
+* **Method**:
+ `POST`
+
+* **Request Body (as a JSON)**:
+<pre>
+{
+        course_num: string;   
+        display_name: string;    
+        semester: string;
+}
+</pre>
+
+* **URL Params**: None
+
+* **Success Response**: Returns a JSON object of the new course
+
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message
+
+
+
 
 ### Get Courses Of A User
 

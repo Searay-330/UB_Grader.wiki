@@ -54,11 +54,12 @@
  `POST`
 
 * **Request Body (as a JSON)**:
+Example:
 <pre>
 {
-        course_num: string;   
-        display_name: string;    
-        semester: string;
+        course_num: "cse331-f17";   
+        display_name: "CSE 331: Introduction to Algorithm Design";    
+        semester: "Fall 17";
 }
 </pre>
 

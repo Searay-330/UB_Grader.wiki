@@ -250,5 +250,20 @@ Example of what req.body can contain:
     * Content: Actual error message
 
 
+### Get All The Submissions of a User In A Specific Assignment
 
+***
+* **URL**: `/api/courses/:course_id/assignments/:assignment_id/usersubmissions'
+
+* **Method**:
+ `GET`
+
+* **URL Params**:  `course_id= id of course as stored in database ` `assignment_id= id of assignment as stored in database `
+
+* **Success Response**: Returns a list of JSON objects, where each JSON object contains the submission in a specific assignment's information, as stored in the database.
+
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message
 

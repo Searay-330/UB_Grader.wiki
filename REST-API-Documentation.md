@@ -80,6 +80,204 @@ Example of what the 3 fields of req.body should contain:
     * Status: 500
     * Content: Actual error message
 
+### Enroll A Single User To A Course
+
+***
+* **URL**: `/api/courses/:course_num/enroll`
+
+* **Method**:
+ `POST`
+
+* **Request Format (User to be enrolled's email and course role should be part of req.body, all lower case)**:
+<pre>
+{
+       student_email: string      
+       course_num: string  
+}
+</pre>
+
+Example of an appropriate request:
+<pre>
+{
+       student_email: 'studentone.442@gmail.com' 
+       course_role: 'student'
+}
+</pre>
+
+* **URL Params**: course_num=course_num as stored in database
+
+* **Success Response**: {Status: 200, Message: 'lorem ipsum'}
+
+* **Error Response**:
+If internal server/database error:
+
+    * Status: 500
+    * Content: Actual error message
+
+If unable to find user/or course:
+
+    * Status: 404
+    * Content: {Status: 404, Message: 'lorem ipsum'}
+
+### Enroll A Single User To A Section In A Course
+
+***
+* **URL**: `/api/courses/:course_num/:section_name/enroll`
+
+* **Method**:
+ `POST`
+
+* **Request Format (User to be enrolled's email should be part of req.body)**:
+<pre>
+{
+       student_email: string      
+}
+</pre>
+
+Example of an appropriate request:
+<pre>
+{
+       student_email: 'studentone.442@gmail.com' 
+}
+</pre>
+
+* **URL Params**: course_num=course_num as stored in database, section_name=section_name as stored in database
+
+* **Success Response**: {Status: 200, Message: 'lorem ipsum'}
+
+* **Error Response**:
+If internal server/database error:
+
+    * Status: 500
+    * Content: Actual error message
+
+If unable to find user/or course:
+
+    * Status: 404
+    * Content: {Status: 404, Message: 'lorem ipsum'}
+
+If user is not enrolled in course:
+
+    * Status: 406
+    * Content: {Status: 406, Message: 'lorem ipsum'}
+
+
+### Remove A Single User From A Section In A Course
+
+***
+* **URL**: `/api/courses/:course_num/:section_name/drop`
+
+* **Method**:
+ `POST`
+
+* **Request Format (User to be dropped's email should be part of req.body)**:
+<pre>
+{
+       student_email: string      
+}
+</pre>
+
+Example of an appropriate request:
+<pre>
+{
+       student_email: 'studentone.442@gmail.com' 
+}
+</pre>
+
+* **URL Params**: course_num=course_num as stored in database, section_name=section_name as stored in database
+
+* **Success Response**: {Status: 200, Message: 'lorem ipsum'}
+
+* **Error Response**:
+If internal server/database error:
+
+    * Status: 500
+    * Content: Actual error message
+
+If unable to find user:
+
+    * Status: 404
+    * Content: {Status: 404, Message: 'lorem ipsum'}
+
+If user is not enrolled in that course and not registered for that section:
+
+    * Status: 406
+    * Content: {Status: 406, Message: 'lorem ipsum'}
+
+
+### Remove A Single User From A Course
+
+***
+* **URL**: `/api/courses/:course_num/drop`
+
+* **Method**:
+ `POST`
+
+* **Request Format (User to be dropped's email should be part of req.body)**:
+<pre>
+{
+       student_email: string      
+}
+</pre>
+
+Example of an appropriate request:
+<pre>
+{
+       student_email: 'studentone.442@gmail.com' 
+}
+</pre>
+
+* **URL Params**: course_num=course_num as stored in database
+
+* **Success Response**: {Status: 200, Message: 'lorem ipsum'}
+
+* **Error Response**:
+If internal server/database error:
+
+    * Status: 500
+    * Content: Actual error message
+
+If unable to find user:
+
+    * Status: 404
+    * Content: {Status: 404, Message: 'lorem ipsum'}
+
+If user is not enrolled in that course:
+
+    * Status: 406
+    * Content: {Status: 406, Message: 'lorem ipsum'}
+
+### Import Class Roster
+
+***
+* **URL**: `/api/courses/:course_num/importRoster`
+
+* **Method**:
+ `POST`
+
+* **Request Format (Boolean indicating whether full class roster is being sent should be part of req.body. **Also the roster as a .csv file should be part of req.file** Note that if complete = true, then any students already registered for course not part of this .csv file will be unregistered from course)**:
+<pre>
+{
+       complete: boolean   
+}
+</pre>
+
+Example of an appropriate request:
+<pre>
+{
+       complete: true 
+}
+</pre>
+
+* **URL Params**: course_num=course_num as stored in database
+
+* **Success Response**: {Status: 200, Message: 'lorem ipsum'}
+
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message
+
 
 ### Update A Course
 

@@ -465,10 +465,10 @@ Example of what req.body can contain:
     * Status: 500
     * Content: Actual error message
 
-### Get All The Submissions of a User In An Assignment Of A Specific Course
+### Get All The Submissions Of A User In An Assignment Of A Specific Course
 
 ***
-* **URL**: `api/courses/:course_num/assignments/:assignment_num/submissions/:email'
+* **URL**: `api/courses/:course_num/assignments/:assignment_num/submissions/:email`
 
 * **Method**:
  `GET`
@@ -485,14 +485,14 @@ Example of what req.body can contain:
 ### Get The Latest Submissions of a User In An Assignment Of A Specific Course
 
 ***
-* **URL**: `api/courses/:course_num/assignments/:assignment_num/submissions/:email/latest'
+* **URL**: `api/courses/:course_num/assignments/:assignment_num/submissions/:email/latest`
 
 * **Method**:
  `GET`
 
 * **URL Params**:  `course_num= course_num of course as stored in database ` `assignment_num= id assignment_num assignment as stored in database ` `email= user's email address`
 
-* **Success Response**:
+* **Success Response**: Returns a JSON object of the latest submission
 
 * **Error Response**:
 

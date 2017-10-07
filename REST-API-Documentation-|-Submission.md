@@ -3,7 +3,7 @@
 ### Get All The Submissions In An Assignment Of A Specific Course
 
 ***
-* **URL**: `api/courses/:course_num/assignments/:assignment_num/submissions'
+* **URL**: `api/courses/:course_num/assignments/:assignment_num/submissions`
 
 * **Method**:
  `GET`

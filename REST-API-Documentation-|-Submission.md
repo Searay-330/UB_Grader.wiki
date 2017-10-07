@@ -1,5 +1,4 @@
 
-***
 ### Get All The Submissions In An Assignment Of A Specific Course
 
 ***
@@ -59,11 +58,11 @@
 * **Method**:
  `POST`
 
-* **Content-Type**
+* **Content-Type:**
 `multipart/form-data`
 
-* **Request**
-` A submission file`
+* **Request:**
+` <file> `
 
 * **URL Params**:  `course_num= course_num of course as stored in database ` `assignment_num= id assignment_num assignment as stored in database `
 

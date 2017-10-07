@@ -62,6 +62,9 @@
 * **Content-Type**
 `multipart/form-data`
 
+* **Request**
+` A submission file`
+
 * **URL Params**:  `course_num= course_num of course as stored in database ` `assignment_num= id assignment_num assignment as stored in database `
 
 * **Success Response**: Returns a JSON object of the new submission

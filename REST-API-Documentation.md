@@ -498,3 +498,23 @@ Example of what req.body can contain:
 
     * Status: 500
     * Content: Actual error message
+
+### Create A Submission In An Assignment Of A Specific Course
+
+***
+* **URL**: `api/courses/:course_num/assignments/:assignment_num/submissions/create`
+
+* **Method**:
+ `POST`
+
+* **Content-Type**
+`multipart/form-data`
+
+* **URL Params**:  `course_num= course_num of course as stored in database ` `assignment_num= id assignment_num assignment as stored in database `
+
+* **Success Response**: Returns a JSON object of the new submission
+
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message

@@ -34,7 +34,7 @@
     * Status: 500
     * Content: Actual error message
 
-### Get The Latest Submissions of a User In An Assignment Of A Specific Course
+### Get The Latest Submission of a User In An Assignment Of A Specific Course
 
 ***
 * **URL**: `api/courses/:course_num/assignments/:assignment_num/submissions/:email/latest`

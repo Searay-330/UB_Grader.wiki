@@ -255,7 +255,7 @@ If user is not enrolled in that course:
 * **Method**:
  `POST`
 
-* **Request Format (Boolean indicating whether full class roster is being sent should be part of req.body. **Also the roster as a .csv file should be part of req.file** Note that if complete = true, then any students already registered for course not part of this .csv file will be unregistered from course)**:
+* **Request Format (Boolean indicating whether full class roster is being sent should be part of req.body. Note that if complete = true, then any students already registered for course not part of this .csv file will be unregistered from course **Also the roster as a .csv file should be part of req.file. The .csv file being submitted should be formatted to contain four columns: First column: student's email. Second column: student's first last name. Third Column: student's last name. Fourth column: The official course_num of the course **)**:
 <pre>
 {
        complete: boolean   

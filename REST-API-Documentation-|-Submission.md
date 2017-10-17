@@ -15,12 +15,12 @@
     * Status: 500
     * Content: Actual error message
 
-If unable to find any submissions in that assignment:
+If unable to find any submissions of that user in the assignment:
 
     * Status: 406
     * Content: {Status: 406, Message: 'lorem ipsum'}
 
-### Get All The Submissions In An Assignment Of A Specific Course
+### Get All The Submissions All The Users In An Assignment Of A Specific Course
 
 ***
 * **URL**: `api/courses/:course_num/assignments/:assignment_num/submissions`
@@ -36,6 +36,11 @@ If unable to find any submissions in that assignment:
 
     * Status: 500
     * Content: Actual error message
+
+If unable to find any submission for the assignment:
+
+    * Status: 406
+    * Content: {Status: 406, Message: 'lorem ipsum'}
 
 ### Get The Latest Submission of a User In An Assignment Of A Specific Course
 
@@ -54,6 +59,77 @@ If unable to find any submissions in that assignment:
     * Status: 500
     * Content: Actual error message
 
+If unable to find any submissions of that user in the assignment:
+
+    * Status: 406
+    * Content: {Status: 406, Message: 'lorem ipsum'}
+
+### Get The Latest Submission Of All Users In An Assignment Of A Specific Course
+
+***
+* **URL**: `/courses/:course_num/assignments/:assignment_num/submissions/latest`
+
+* **Method**:
+ `GET`
+
+* **URL Params**:  `course_num= course_num of course as stored in database ` `assignment_num= id assignment_num assignment as stored in database `
+
+* **Success Response**: Returns a list of JSON objects, where each JSON object contains the submission in an assignment of a specific course, as stored in the database.
+
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message
+
+If unable to find any submissions the assignment:
+
+    * Status: 406
+    * Content: {Status: 406, Message: 'lorem ipsum'}
+
+### Get The Latest Submission Of All Users In All Assignments Of A Specific Course
+
+***
+* **URL**: `/courses/:course_num/submissions/latest`
+
+* **Method**:
+ `GET`
+
+* **URL Params**:  `course_num= course_num of course as stored in database`
+
+* **Success Response**: Returns a list of JSON objects, where each JSON object contains the submission in an assignment of a specific course, as stored in the database.
+
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message
+
+If unable to find any submissions:
+
+    * Status: 406
+    * Content: {Status: 406, Message: 'lorem ipsum'}
+
+### Get The Latest Submission Of A Users In All Assignments Of A Specific Course
+
+***
+* **URL**: `/courses/:course_num/submissions/:email/latest`
+
+* **Method**:
+ `GET`
+
+* **URL Params**:  `course_num= course_num of course as stored in database`
+
+* **Success Response**: Returns a list of JSON objects, where each JSON object contains the submission in an assignment of a specific course, as stored in the database.
+
+* **Error Response**:
+
+    * Status: 500
+    * Content: Actual error message
+
+If unable to find any submissions:
+
+    * Status: 406
+    * Content: {Status: 406, Message: 'lorem ipsum'}
+
 ### Create A Submission In An Assignment Of A Specific Course
 
 ***
@@ -61,9 +137,6 @@ If unable to find any submissions in that assignment:
 
 * **Method**:
  `POST`
-
-* **Content-Type:**
-`multipart/form-data`
 
 * **Request:**
 ` <file> `

@@ -108,7 +108,7 @@ If unable to find any submissions:
     * Status: 406
     * Content: {Status: 406, Message: 'lorem ipsum'}
 
-### Get The Latest Submission Of A Users In All Assignments Of A Specific Course
+### Get The Latest Submission Of A User In All Assignments Of A Specific Course
 
 ***
 * **URL**: `/courses/:course_num/submissions/:email/latest`

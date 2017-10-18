@@ -8,7 +8,7 @@ After you have the project running locally, here is a breakdown of this reposito
 ### Frontend
 Our frontend uses [React](https://github.com/facebook/react/), Facebook's popular Javascript UI framework, as well as [React Redux](https://github.com/reactjs/react-redux), which binds React to Redux. It is recommended that you are familiar with these frameworks. We also use the [Material UI](https://github.com/callemall/material-ui) Component library for it's stylized UI components
 
-All client code is located in the `client` directory. The directories an files in `client` that are of particular interest are as follows:
+All frontend client code is located in the `client` directory. The directories an files in `client` that are of particular interest are as follows:
 ```
 client/
 ├── components/

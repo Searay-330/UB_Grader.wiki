@@ -10,19 +10,25 @@ Our frontend uses [React](https://github.com/facebook/react/), Facebook's popula
 
 All client code is located in the `client` directory. The directories an files in `client` that are of particular interest are as follows:
 ```
-├── components
+├── components/
 |   └── ...  
-├── modules   
+├── modules/
 |   └── ...  
-├── utility 
+├── utility/
 |   └── ...
 ...
-├── App.js  
-├── index.js
+├── main.css
 ├── reducers.js
 ├── routes.js
 ...
 ```
+
+* **`components/`**
+* **`modules/`**
+* **`utilty/`**
+* **`main.css`**
+* **`reducers.js`**
+* **`routes.js`**
 
 ### Backend
 

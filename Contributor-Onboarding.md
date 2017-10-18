@@ -10,9 +10,9 @@ Our frontend uses [React](https://github.com/facebook/react/), Facebook's popula
 
 All client code is located in the `client` directory. The contents of `client` are as follows:
 ```
-├── _config.yml  
-├── _drafts  
-|   ├── begin-with-the-crazy-ideas.textile  
+├── _config.yml
+|   └── on-simplicity-in-technology.markdown  
+├── _drafts   
 |   └── on-simplicity-in-technology.markdown  
 ├── _includes  
 |   ├── footer.html  

@@ -9,8 +9,8 @@ After you have the project running locally, here is a breakdown of this reposito
 Our frontend uses [React](https://github.com/facebook/react/), Facebook's popular Javascript UI framework, as well as [React Redux](https://github.com/reactjs/react-redux), which binds React to Redux. It is recommended that you are familiar with these frameworks.
 
 All client code is located in the `client` directory. The contents of `client` are as follows:
-├── _config.yml
 
+├── _config.yml
 ├── _drafts
 |   ├── begin-with-the-crazy-ideas.textile
 |   └── on-simplicity-in-technology.markdown

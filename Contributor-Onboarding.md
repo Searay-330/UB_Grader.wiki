@@ -8,23 +8,20 @@ After you have the project running locally, here is a breakdown of this reposito
 ### Frontend
 Our frontend uses [React](https://github.com/facebook/react/), Facebook's popular Javascript UI framework, as well as [React Redux](https://github.com/reactjs/react-redux), which binds React to Redux. It is recommended that you are familiar with these frameworks.
 
-All client code is located in the `client` directory. The contents of `client` are as follows:
+All client code is located in the `client` directory. The directories an files in `client` that are of particular interest are as follows:
 ```
-├── _config.yml
-|   └── on-simplicity-in-technology.markdown  
-├── _drafts   
-|   └── on-simplicity-in-technology.markdown  
-├── _includes  
-|   ├── footer.html  
-|   └── header.html  
-├── _layouts  
-|   ├── default.html  
-|   └── post.html  
-├── _posts  
-├── _data  
-|   └── members.yml  
-├── _site  
-└── index.html
+├── components
+|   └── ...  
+├── modules   
+|   └── ...  
+├── utility 
+|   └── ...
+...
+├── App.js  
+├── index.js
+├── reducers.js
+├── routes.js
+...
 ```
 
 ### Backend

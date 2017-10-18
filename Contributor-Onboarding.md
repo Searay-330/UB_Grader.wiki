@@ -12,4 +12,5 @@ On this project we are following a feature branch model of version control. All 
 
 ## **Commits and Pull Requests**
 Pull requests will be reviewed by the team to which the feature relates (frontend or backend). The members of the teams can be found in the [Member-Roles](Theknickerbocker/UB_Grader/wiki/Member-Roles) page.
-**Commit Messages:
+### **Commit Messages**
+Commit messages should be titled with relevant information as to what changes were made to the repository. Titles should be one line of a max of 65 characters and any additional information should be put in the body of the commit message.

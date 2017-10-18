@@ -12,7 +12,7 @@ On this project we are following a feature branch model of version control. All 
 
 ## **Pull Requests**
 **All pull requests should be based in the** `dev` **branch**.
-* Pull requests will be reviewed by the team to which the feature relates (frontend or backend). The members of the teams can be found in the [Member-Roles](https://github.com/Theknickerbocker/UB_Grader/wiki/Member-Roles) page.
+* Pull requests will be reviewed by the team to which the feature relates (frontend or backend). The members of the teams can be found in the [Member-Roles](https://github.com/Theknickerbocker/UB_Grader/wiki/Member-Roles) page. In order for your branch to be reviewed you will need to add one team member to the reviewers of your pull request.
 * Messages should describe what the purpose of the branch is as well as include the resolution of the issue that the branch relates to.
 **Example:
 > The `fe_course_page` branch creates a page in which students and teachers can see and access all courses in which they are currently a part of. Resolve #7

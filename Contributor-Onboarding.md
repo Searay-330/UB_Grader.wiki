@@ -15,7 +15,7 @@ On this project we are following a feature branch model of version control. All 
 * Pull requests will be reviewed by the team to which the feature relates (frontend or backend). The members of the teams can be found in the [Member-Roles](Theknickerbocker/UB_Grader/wiki/Member-Roles) page.
 * Messages should describe what the purpose of the branch is as well as include the resolution of the issue that the branch relates to.
 **Example:
-> The `fe_course_page` creates a page in which students and teachers can see and access all courses in which they are currently a part of. Resolve #7
+> The `fe_course_page` branch creates a page in which students and teachers can see and access all courses in which they are currently a part of. Resolve #7
 
 ## **Commit Messages**
 Commit messages should be titled with relevant information as to what changes were made to the repository. Titles should be one line of a max of 65 characters and any additional information should be put in the body of the commit message.

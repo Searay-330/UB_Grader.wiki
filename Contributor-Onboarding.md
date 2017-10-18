@@ -1,7 +1,7 @@
 Hello and thank you for your interest in contributing to this project. Before you start contributing we ask that you follow a couple of guidelines:
 
 ## **Branches**
-On this project we are following a feature branch model of version control. All contributions should be in response to an issue, and if there is not a corresponding issue already created one then please create one. 
+On this project we are following a feature branch model of version control. All contributions should be in response to an issue, and if there is not a corresponding issue already created then please create one. **Branches should be made off of the `dev` branch**
 
 ### **Naming Conventions**
 * Names should be all lowercase letters, with underscore separated words relating to the feature being added in the branch.
@@ -10,7 +10,8 @@ On this project we are following a feature branch model of version control. All 
 **Example:**
 `fe_courses_page`
 
-## **Commits and Pull Requests**
-Pull requests will be reviewed by the team to which the feature relates (frontend or backend). The members of the teams can be found in the [Member-Roles](Theknickerbocker/UB_Grader/wiki/Member-Roles) page.
-### **Commit Messages**
+## **Pull Requests**
+Pull requests will be reviewed by the team to which the feature relates (frontend or backend). The members of the teams can be found in the [Member-Roles](Theknickerbocker/UB_Grader/wiki/Member-Roles) page. All
+
+## **Commit Messages**
 Commit messages should be titled with relevant information as to what changes were made to the repository. Titles should be one line of a max of 65 characters and any additional information should be put in the body of the commit message.

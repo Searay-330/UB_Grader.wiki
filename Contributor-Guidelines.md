@@ -19,14 +19,3 @@ On this project we are following a feature branch model of version control. All 
 
 ## **Commit Messages**
 Commit messages should be titled with relevant information as to what changes were made to the repository. Titles should be one line of a max of 65 characters and any additional information should be put in the body of the commit message.
-
-
-# Getting Started
-Now that the guidelines to contributing are out of the way, you should get the project running locally using the directions in our wiki [Home](https://github.com/Theknickerbocker/UB_Grader/wiki).
-
-After you have the project running locally, here is a breakdown of this repository:
-
-### Frontend
-All client code is located in the `client` directory
-
-### Backend

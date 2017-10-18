@@ -1,9 +1,6 @@
 Welcome to the UB_Grader wiki!
 
-# UB_Grader
-
-
-Ubuntu Linux install instructions
+# Ubuntu Linux install instructions
 
 1-First install nodejs
 ```

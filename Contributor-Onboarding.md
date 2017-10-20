@@ -35,4 +35,26 @@ Mess around with the client to get a feel for how everything is hooked up. If yo
 
 ### Backend
 
-**TODO**
+All the backend code is located in the `server` directory. The directories and files in `server` that are of particular interest are as follows:
+```
+server/
+├── controllers/
+|   └── ...  
+├── models/
+|   └── ...  
+├── routes/
+|   └── routes.js
+├── util/
+|   └── ... 
+...
+├── server.js
+...
+```
+
+* **`controllers/`** - Contains the various 'controller' files that contain the vast majority of the backend logic. Most of the code that is written for the backend is contained in this folder.
+* **`models/`** - The models folder contains the database schemas for our MonogDB database.
+* **`routes/`** - Contains all the REST API routes set up using the Express Router. The core logic for each route is contained in the controllers folder so a route just calls a function from one of the controllers.
+* **`util/`** - Contains various util functions and other definitions used throughout the server folder (such as a function to determine if a user has valid access level to access a route, etc.)
+* **`server.js`** - The main server file that essentially sets up the project as MERN stack, Google OAuth setup, etc.
+
+The vast majority of code that you add if it is backend related will involve you adding a route if needed to routes.js and the corresponding logic into the appropriate controller in the controllers folder.

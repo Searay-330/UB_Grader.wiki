@@ -60,10 +60,12 @@ Email: studentone.442@gmail.com
 Password: cse442fall2017
 
 Please use the following login credentials to see the view of a sample instructor:
+
 Email: teacherone.442@gmail.com
 Password: cse442fall2017
 
 Please use the following login credentials to see the view of a sample ADMIN:
+
 Email: superuserone.442@gmail.com
 Password: cse442fall2017
 

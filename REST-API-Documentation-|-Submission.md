@@ -17,8 +17,8 @@
 
 If unable to find any submissions of that user in the assignment:
 
-    * Status: 406
-    * Content: {Status: 406, Message: 'lorem ipsum'}
+    * Status: 404
+    * Content: {Status: 404, Message: 'lorem ipsum'}
 
 ### Get All The Submissions All The Users In An Assignment Of A Specific Course
 
@@ -39,8 +39,8 @@ If unable to find any submissions of that user in the assignment:
 
 If unable to find any submission for the assignment:
 
-    * Status: 406
-    * Content: {Status: 406, Message: 'lorem ipsum'}
+    * Status: 404
+    * Content: {Status: 404, Message: 'lorem ipsum'}
 
 ### Get The Latest Submission of a User In An Assignment Of A Specific Course
 
@@ -61,8 +61,8 @@ If unable to find any submission for the assignment:
 
 If unable to find any submissions of that user in the assignment:
 
-    * Status: 406
-    * Content: {Status: 406, Message: 'lorem ipsum'}
+    * Status: 404
+    * Content: {Status: 404, Message: 'lorem ipsum'}
 
 ### Get The Latest Submission Of All Users In An Assignment Of A Specific Course
 
@@ -83,8 +83,8 @@ If unable to find any submissions of that user in the assignment:
 
 If unable to find any submissions the assignment:
 
-    * Status: 406
-    * Content: {Status: 406, Message: 'lorem ipsum'}
+    * Status: 404
+    * Content: {Status: 404, Message: 'lorem ipsum'}
 
 ### Get The Latest Submission Of All Users In All Assignments Of A Specific Course
 
@@ -105,8 +105,8 @@ If unable to find any submissions the assignment:
 
 If unable to find any submissions:
 
-    * Status: 406
-    * Content: {Status: 406, Message: 'lorem ipsum'}
+    * Status: 404
+    * Content: {Status: 404, Message: 'lorem ipsum'}
 
 ### Get The Latest Submission Of A User In All Assignments Of A Specific Course
 
@@ -127,8 +127,8 @@ If unable to find any submissions:
 
 If unable to find any submissions:
 
-    * Status: 406
-    * Content: {Status: 406, Message: 'lorem ipsum'}
+    * Status: 404
+    * Content: {Status: 404, Message: 'lorem ipsum'}
 
 ### Create A Submission In An Assignment Of A Specific Course
 

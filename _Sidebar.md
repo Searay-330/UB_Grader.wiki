@@ -9,9 +9,6 @@
 * [Guidelines](https://github.com/Theknickerbocker/UB_Grader/wiki/Contributor-Guidelines)
 * [Onboarding](https://github.com/Theknickerbocker/UB_Grader/wiki/Contributor-Onboarding)
 
-**User Stories**
-* [User Stories](https://github.com/Theknickerbocker/UB_Grader/wiki/User-Stories)
-
 **Misc.**
 * [Member Roles](https://github.com/Theknickerbocker/UB_Grader/wiki/Member-Roles)
-
+* [User Stories](https://github.com/Theknickerbocker/UB_Grader/wiki/User-Stories)

@@ -12,6 +12,6 @@
 **User Stories**
 * [User Stories](https://github.com/Theknickerbocker/UB_Grader/wiki/User-Stories)
 
-**Member Roles**
-* [Roles](https://github.com/Theknickerbocker/UB_Grader/wiki/Member-Roles)
+**Misc.**
+* [Member Roles](https://github.com/Theknickerbocker/UB_Grader/wiki/Member-Roles)
 

@@ -1,17 +1,17 @@
 # Ubuntu Linux install instructions
-
+> These instructions are tested and working on Ubuntu 14.04 and 16.04. Use other versions at your own risk.
 ### 1. Install Node.js
-```
+
 https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
-```
+
 Follow the Node.js **version 8** install instructions.
 
 Afterward, verify that your npm version is 5.3.0
 
 ### 2. Install MongoDB
-```
+
 https://docs.mongodb.com/master/tutorial/install-mongodb-on-ubuntu
-```
+
 
 ### 3. Clone Our Repository
 This can be done with the following command:

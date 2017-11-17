@@ -1,36 +1,40 @@
-Welcome to the UB_Grader wiki!
-
 # Ubuntu Linux install instructions
 
-1-First install nodejs
+### 1. Install Node.js
 ```
 https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
 ```
-Make sure to follow nodejs version 8 install instructions
-Make sure you have npm version 5.3.0
+Follow the Node.js **version 8** install instructions.
 
-2-Install mongodb
+Afterward, verify that your npm version is 5.3.0
+
+### 2. Install MongoDB
 ```
 https://docs.mongodb.com/master/tutorial/install-mongodb-on-ubuntu
 ```
 
-Those are the two prerequisites.
-
-Now clone the repo.
+### 3. Clone Our Repository
+This can be done with the following command:
 ```
 git clone https://github.com/Theknickerbocker/UB_Grader.git
 ```
+By default, you will have our most recent public release. If you want our in-development version, travel into the UB_Grader directory and checkout the "dev" branch with the following commands:
 ```
 cd UB_Grader
 git checkout dev
 ```
+### 4. Install npm
+While in the UB_Grader directory, enter the following command and wait for the installation to complete:
 ```
-
 npm install
+```
+### 5. Configure Google OAuth API Keys
+First create the config directory and keys.js file using the following commands:
+```
 mkdir server/config
 touch server/config/keys.js
 ```
-Make sure you you have your own Google OAuth 2.0 API keys. Inside of keys.js you need to put your googleClientID and googleClientSecret  keys. The cookieKey is completely arbritrary and can be any random string. 
+Make sure you you have your own Google OAuth 2.0 API keys. Inside of keys.js you need to put your googleClientID and googleClientSecret keys. The cookieKey is completely arbitrary and can be any random string. 
 
 Example:
 ```

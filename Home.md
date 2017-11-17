@@ -46,13 +46,21 @@ cookieKey: 'randomstring'
 ```
 Also be sure to create a OAuth 2.0 Client ID and in which http://localhost:8000 is added to your authorized Javascript origins and that http://localhost:8000/api/auth/google/callback is added to your authorize redirect URIs.
 
-Lastly, you'll need to have Tango set up locally and the directions to do so can be found at https://github.com/daviddob/Tango/wiki
+### 6. Set Up Tango
+To run actual autograded jobs, you'll need to have Tango set up locally. The directions to do so can be found at https://github.com/daviddob/Tango/wiki
 
-Then you can run the following commands in your terminal:
+### 7. Launch!
 
+Run npm install again
 ```
 npm install 
+```
+Start the database
+```
 sudo service mongod start
+```
+Start the application!
+```
 npm start
 ```
 
@@ -73,4 +81,4 @@ Please use the following login credentials to see the view of a sample ADMIN:
 * Email: superuserone.442@gmail.com
 * Password: cse442fall2017
 
-Note: You can also directly visit http://challenger.adhishchugh.com/ to view a live version of the prototype and login with the above credentials, if you wish to avoid all the setup.
+Note: You can also directly visit http://challenger.adhishchugh.com/ to view a live version of the beta and login with the above credentials, if you wish to avoid all the setup.

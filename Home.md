@@ -28,6 +28,20 @@ While in the UB_Grader directory, enter the following command and wait for the i
 ```
 npm install
 ```
+### 5. Generate Google OAuth 2.0 Credentials
+Visit the [Google API Console](https://console.developers.google.com) and go to the "Credentials" section.
+Create new credentials and select the "OAuth client ID" option.
+Set it up as a web application, name it whatever you want ("AutoGrader" is fine).
+Under "Authorized JavaScript origins", enter:
+```
+http://localhost:8000
+```
+Under "Authorized redirect URIs" enter:
+```
+http://localhost:8000/api/auth/google/callback
+```
+This will enable you to deploy locally. Add any other origins and URIs here that you may need to host later.
+
 ### 5. Configure Google OAuth API Keys
 First create the config directory and keys.js file using the following commands:
 ```

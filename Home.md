@@ -1,4 +1,4 @@
-# Ubuntu Linux install instructions
+# Ubuntu Linux Install and Setup Instructions
 > These instructions are tested and working on Ubuntu 14.04 and 16.04. Use other versions at your own risk.
 ### 1. Install Node.js
 

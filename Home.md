@@ -23,7 +23,7 @@ By default, you will have our most recent public release. If you want our in-dev
 cd UB_Grader
 git checkout dev
 ```
-### 4. Install npm
+### 4. npm install
 While in the UB_Grader directory, enter the following command and wait for the installation to complete:
 ```
 npm install

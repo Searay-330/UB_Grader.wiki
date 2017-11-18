@@ -58,6 +58,7 @@ googleClientID:'randomstring.apps.googleusercontent.com',
 googleClientSecret: 'secret key',
 cookieKey: 'randomstring'
 }
+Make sure you don't have any spaces at the beginning and/or ends of your keys. This sometimes happens with copy/paste and it will break the app.
 ```
 
 ### 6. Set Up Tango

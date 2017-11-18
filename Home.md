@@ -41,16 +41,17 @@ Under "Authorized redirect URIs" enter:
 http://localhost:8000/api/auth/google/callback
 ```
 This will enable you to deploy locally. Add any other origins and URIs here that you may need to host later.
+Upon creating your credentials, you should have access to a Client ID and a Client Secret. You need these for the next step.
 
-### 5. Configure Google OAuth API Keys
+### 6. Configure the App for Google OAuth
 First create the config directory and keys.js file using the following commands:
 ```
 mkdir server/config
 touch server/config/keys.js
 ```
-Make sure you you have your own Google OAuth 2.0 API keys. Inside of keys.js you need to put your googleClientID and googleClientSecret keys. The cookieKey is completely arbitrary and can be any random string. 
+Inside of keys.js you need to put your googleClientID and googleClientSecret keys that you generated in the previous step. The cookieKey is completely arbitrary and can be any random string. 
 
-Example:
+Example keys.js:
 ```
 module.exports = {
 googleClientID:'randomstring.apps.googleusercontent.com',
@@ -58,7 +59,6 @@ googleClientSecret: 'secret key',
 cookieKey: 'randomstring'
 }
 ```
-Also be sure to create a OAuth 2.0 Client ID and in which http://localhost:8000 is added to your authorized Javascript origins and that http://localhost:8000/api/auth/google/callback is added to your authorize redirect URIs.
 
 ### 6. Set Up Tango
 To run actual autograded jobs, you'll need to have Tango set up locally. The directions to do so can be found at https://github.com/daviddob/Tango/wiki

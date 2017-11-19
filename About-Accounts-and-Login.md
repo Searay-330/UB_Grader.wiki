@@ -15,3 +15,7 @@ Students are the common user. They see only the courses in which they have been 
 
 # Account Creation
 Accounts for users are created automatically once a new user logs in with their Google Account. However, this user by default has no power and is assigned to no classes. The most powerful users, Admins, must be placed manually in the database by those deploying and maintaining the application. Instructors are assigned to courses by Admins and Students are added to those courses by Instructors.
+
+Accounts for users are also automatically generated if a user is added to a course before they have signed in for the first time. When they eventually do sign in, their login will be paired with the pre-generated user.
+
+In other words, most of this stuff is taken care of for you. There is no formal account creation system and you do not need one!

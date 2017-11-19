@@ -79,22 +79,27 @@ Start the application!
 ```
 npm start
 ```
+That should have you up and running on localhost:8000 in your web browser.
 
-That should have you up and running on localhost:8000.
+### 8. Setting up an Administrator Account
 
-Please use the following login credentials to see the view of a sample student registered for a course:
+When you first log in to your deployed app you will notice there is nothing and you can do nothing. You will first need to designate an Admin Account. For more info about the account types and user hierarchy, read the "About Accounts and Login" section below.
 
-* Email: studentone.442@gmail.com
-* Password: cse442fall2017
+Open up `server/config/dummyData.js` in your favorite text editor. Here you will see a bunch of sample accounts that get created when the server is first run. There is one of the sample Admin users that gets created:
+```
+const user9 = new User({
+                            first_name:     'SuperUser', 
+                            last_name:      'One', 
+                            email:          'superuserone.442@gmail.com', 
+                            sys_role:       'admin',
+                            person_number:  '90601393', 
+                            updated_at:      new Date(),       
+                        });
+```
+You can simply edit these fields to correspond to the account you want to be an Admin. `email` is the most important key for identification. 
 
-Please use the following login credentials to see the view of a sample instructor:
+After you make this edit, you will need to force the database to re-populate with this new data. This requires you drop the database that was generated the first time you launched it. We recommend using a GUI tool such as Robo 3T or UMongo for doing this. Such tools also allow you to view your existing users in the DB to make sure everything is correct.
 
-* Email: teacherone.442@gmail.com
-* Password: cse442fall2017
+Once that is done, launch the app again, and the database will populate with your new Administrator Account configured. You can now log in the that account and begin creating courses and assigning instructors.
 
-Please use the following login credentials to see the view of a sample ADMIN:
 
-* Email: superuserone.442@gmail.com
-* Password: cse442fall2017
-
-Note: You can also directly visit http://challenger.adhishchugh.com/ to view a live version of the beta and login with the above credentials, if you wish to avoid all the setup.

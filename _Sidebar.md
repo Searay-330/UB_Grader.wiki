@@ -10,5 +10,6 @@
 * [Onboarding](https://github.com/Theknickerbocker/UB_Grader/wiki/Contributor-Onboarding)
 
 **Misc.**
+* [About Accounts and Login](https://github.com/Theknickerbocker/UB_Grader/wiki/About-Accounts-and-Login)
 * [Member Roles](https://github.com/Theknickerbocker/UB_Grader/wiki/Member-Roles)
 * [User Stories](https://github.com/Theknickerbocker/UB_Grader/wiki/User-Stories)

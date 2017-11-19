@@ -6,7 +6,7 @@ https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-di
 
 Follow the Node.js **version 8** install instructions.
 
-Afterward, verify that your npm version is 5.3.0
+Afterward, verify that your npm version is 5.3.0 or greater. If a newer version isn't working for you, try to get 5.3.0.
 
 ### 2. Install MongoDB
 

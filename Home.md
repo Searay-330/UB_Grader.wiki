@@ -83,9 +83,9 @@ That should have you up and running on localhost:8000 in your web browser.
 
 ### 8. Setting up an Administrator Account
 
-When you first log in to your deployed app you will notice there is nothing and you can do nothing. You will first need to designate an Admin Account. For more info about the account types and user hierarchy, read the "About Accounts and Login" section below.
+When you first log in to your deployed app you will notice there is nothing and you can do nothing. You will first need to designate an Admin Account. For more info about the account types and user hierarchy, read the "About Accounts and Login" section of the Wiki.
 
-Open up `server/config/dummyData.js` in your favorite text editor. Here you will see a bunch of sample accounts that get created when the server is first run. There is one of the sample Admin users that gets created:
+Open up `server/config/dummyData.js` in your favorite text editor. Here you will see a bunch of sample accounts that get created when the server is first run. Here is one of the sample Admin users that gets created:
 ```
 const user9 = new User({
                             first_name:     'SuperUser', 

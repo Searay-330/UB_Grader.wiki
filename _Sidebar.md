@@ -1,5 +1,5 @@
 **Wiki**
-* [Home](https://github.com/Theknickerbocker/UB_Grader/wiki)
+* [Home/Setup](https://github.com/Theknickerbocker/UB_Grader/wiki)
 
 **Documentation**
 * [User and Course REST API](https://github.com/Theknickerbocker/UB_Grader/wiki/REST-API-Documentation-%7C-User-and-Course)

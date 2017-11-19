@@ -65,7 +65,24 @@ Make sure you don't have any spaces at the beginning and/or ends of your keys. T
 ### 6. Set Up Tango
 To run actual autograded jobs, you'll need to have Tango set up locally. The directions to do so can be found at https://github.com/daviddob/Tango/wiki
 
-### 7. Launch!
+### 7. Preparing an Administrator Account
+
+In order to be able to do anything once you launch the app, you will first need to designate an Admin account. For more info about the account types and user hierarchy, read the "[About Accounts and Login](https://github.com/Theknickerbocker/UB_Grader/wiki/About-Accounts-and-Login)" section of the Wiki.
+
+Open up `server/config/dummyData.js` in your favorite text editor. Here you will see a bunch of sample accounts that get created when the server is first run. Here is one of the sample Admin users that gets created:
+```
+const user9 = new User({
+                            first_name:     'SuperUser', 
+                            last_name:      'One', 
+                            email:          'superuserone.442@gmail.com', 
+                            sys_role:       'admin',
+                            person_number:  '90601393', 
+                            updated_at:      new Date(),       
+                        });
+```
+You can simply edit these fields to correspond to the account you want to be an Admin. `email` is the most important key for identification. When you launch the app in the next step, the database will be automatically populated with this data.
+
+### 8. Launch!
 
 Run npm install again
 ```
@@ -80,26 +97,8 @@ Start the application!
 npm start
 ```
 That should have you up and running on localhost:8000 in your web browser.
+You should now be able to log into the designated Admin account and begin creating courses and assigning instructors.
 
-### 8. Setting up an Administrator Account
+For managing your database, we recommend using a GUI tool such as Robo 3T or UMongo. Such tools also allow you to view your existing users in the DB to make sure everything is correct.
 
-When you first log in to your deployed app you will notice there is nothing and you can do nothing. You will first need to designate an Admin Account. For more info about the account types and user hierarchy, read the "[About Accounts and Login](https://github.com/Theknickerbocker/UB_Grader/wiki/About-Accounts-and-Login)" section of the Wiki.
-
-Open up `server/config/dummyData.js` in your favorite text editor. Here you will see a bunch of sample accounts that get created when the server is first run. Here is one of the sample Admin users that gets created:
-```
-const user9 = new User({
-                            first_name:     'SuperUser', 
-                            last_name:      'One', 
-                            email:          'superuserone.442@gmail.com', 
-                            sys_role:       'admin',
-                            person_number:  '90601393', 
-                            updated_at:      new Date(),       
-                        });
-```
-You can simply edit these fields to correspond to the account you want to be an Admin. `email` is the most important key for identification. 
-
-After you make this edit, you will need to force the database to re-populate with this new data. This requires you drop the database that was generated the first time you launched it. We recommend using a GUI tool such as Robo 3T or UMongo for doing this. Such tools also allow you to view your existing users in the DB to make sure everything is correct.
-
-Once that is done, launch the app again, and the database will populate with your new Administrator Account configured. You can now log in the that account and begin creating courses and assigning instructors.
-
-
+Enjoy!

@@ -1,4 +1,4 @@
-Don't want to deploy anything? Are you a grader for CSE 442? Let us make your job easier, read about our [Live Demo](https://rshanule.github.io/UB-Grader-Landing/grader-demo/).
+Don't want to deploy anything? Are you a grader for CSE 442? Let us make your job easier, check out our [Live Demo](https://rshanule.github.io/UB-Grader-Landing/grader-demo/).
 
 # Ubuntu Linux Install and Setup Instructions
 > These instructions are tested and working on Ubuntu 14.04 and 16.04. Use other versions at your own risk.
